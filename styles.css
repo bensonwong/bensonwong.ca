@@ -68,6 +68,19 @@ h1 > span { color: #727966; }
 .stage-footnote { position: absolute; bottom: 23px; font-size: 9px; letter-spacing: .04em; color: #626957; }
 .project-stage--citation { background: #eceef2; padding: 26px; }
 .project-stage--phimodel { background: #ebeeec; padding: 26px; }
+.bench { width: 100%; max-width: 450px; align-self: stretch; margin: 0; font-size: 12px; color: var(--body); }
+.bench summary { cursor: pointer; width: fit-content; border-bottom: 1px solid var(--line); }
+.bench summary:hover { border-color: currentColor; }
+.bench-scroll { overflow-x: auto; margin-top: 12px; }
+.bench table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.bench caption { text-align: left; padding-bottom: 8px; color: var(--muted); }
+.bench th, .bench td { padding: 6px 12px 6px 0; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; white-space: nowrap; }
+.bench td { text-align: right; }
+.bench thead th { color: var(--muted); }
+.bench thead th:not(:first-child) { text-align: right; }
+.bench tbody tr:first-child th, .bench tbody tr:first-child td { color: var(--ink); font-weight: 600; }
+.bench-note { margin: 8px 0 0; }
+.bench th:last-child, .bench td:last-child { padding-right: 0; }
 .film-frame--phimodel { display: block; aspect-ratio: 1152 / 822; box-shadow: 0 12px 36px #26304712; }
 .project-stage--phimask { background: #f1e7e8; padding: 20px; }
 .project--featured .project-stage--phimask { aspect-ratio: auto; padding: 32px; }
