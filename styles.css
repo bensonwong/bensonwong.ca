@@ -63,6 +63,8 @@ h1 > span { color: #727966; }
 .project-stage--clamp { padding: 36px 26px; background: #eef0e9; }
 .stage-footnote { position: absolute; bottom: 23px; font-size: 9px; letter-spacing: .04em; color: #626957; }
 .project-stage--citation { background: #eceef2; padding: 26px; }
+.project-stage--phimodel { background: #ebeeec; padding: 26px; }
+.film-frame--phimodel { display: block; aspect-ratio: 1152 / 822; box-shadow: 0 12px 36px #26304712; }
 .project-stage--phimask { background: #f1e7e8; padding: 20px; }
 .project--featured .project-stage--phimask { aspect-ratio: auto; padding: 32px; }
 .project--featured .film-frame--phimask { max-width: 1060px; }
