@@ -42,6 +42,10 @@ h1 > span { color: #727966; }
 .intro-copy { max-width: 500px; margin: 22px 0 0; font-size: 15px; line-height: 1.8; color: var(--body); }
 .text-link { display: inline-flex; align-items: center; gap: 9px; width: fit-content; font-size: 12px; line-height: 1.6; text-decoration: none; border-bottom: 1px solid #b9bdb1; padding-bottom: 3px; }
 .text-link:hover { border-color: var(--ink); }
+.proof { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 18px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--body); }
+.proof a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); }
+.proof a:hover { border-color: currentColor; }
+.proof strong { font-weight: 600; color: var(--ink); }
 .intro-link { margin-top: 22px; }
 .career { padding-top: 14px; }
 .career-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 25px; }
